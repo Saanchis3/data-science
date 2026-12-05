@@ -1,0 +1,13 @@
+{
+    "dataset": "Telco-Customer-Churn.csv",
+    "total_rows": 7043,
+    "train_rows": 5634,
+    "test_rows": 1409,
+    "test_size": 0.2,
+    "random_state": 42,
+    "stratified": true,
+    "comparison_threshold": 0.5,
+    "positive_class": "Yes",
+    "deployed_gradient_boosting_threshold": 0.35,
+    "note": "The four-model comparison uses threshold 0.50 for every model. The deployed Gradient Boosting threshold is reported separately."
+}

@@ -1,0 +1,10 @@
+{
+    "Model": "Gradient Boosting",
+    "Threshold": 0.35,
+    "Accuracy": 0.7764371894960965,
+    "Precision": 0.5626326963906582,
+    "Recall": 0.7085561497326203,
+    "F1 Score": 0.6272189349112426,
+    "ROC AUC": 0.8441266888837221,
+    "Average Precision": 0.6631630109522626
+}

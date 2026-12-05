@@ -1,0 +1,17 @@
+Model,Actual,Predicted,Count
+Logistic Regression,No,No,926
+Logistic Regression,No,Yes,109
+Logistic Regression,Yes,No,165
+Logistic Regression,Yes,Yes,209
+Decision Tree,No,No,913
+Decision Tree,No,Yes,122
+Decision Tree,Yes,No,162
+Decision Tree,Yes,Yes,212
+Random Forest,No,No,936
+Random Forest,No,Yes,99
+Random Forest,Yes,No,181
+Random Forest,Yes,Yes,193
+Gradient Boosting,No,No,938
+Gradient Boosting,No,Yes,97
+Gradient Boosting,Yes,No,178
+Gradient Boosting,Yes,Yes,196
