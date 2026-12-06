@@ -8,6 +8,61 @@ Customer churn is a major challenge for subscription-based businesses. Identifyi
 
 This project uses the IBM Telco Customer Churn dataset to develop an interactive machine learning application that predicts customer churn risk, identifies customer segments, explains model predictions, and provides personalized retention recommendations.
 
+## 📸 Application Screenshots
+
+Explore the key components of the Customer Churn Intelligence application.
+
+### 1. Business Analytics Overview
+
+Displays customer-level business metrics, overall churn rate, customer distribution, and churn patterns by contract type.
+
+![Business Analytics Overview](screenshots/overview.png)
+
+### 2. Model Performance Dashboard
+
+Compares Logistic Regression, Decision Tree, Random Forest, and Gradient Boosting using accuracy, precision, recall, F1-score, and ROC-AUC. Also includes confusion matrices and threshold analysis.
+
+![Model Performance Dashboard](screenshots/model-performance.png)
+
+### 3. Model Explainability with SHAP
+
+Explains why a particular customer might churn by identifying the features that increase or decrease the model's prediction.
+
+![SHAP Explainability](screenshots/shap-explanation.png)
+
+### 4. Personalized Retention Recommendations
+
+Generates customer-specific retention suggestions using the predicted churn risk, customer profile, segment membership, and SHAP evidence.
+
+![Retention Recommendations](screenshots/retention-recommendations.png)
+
+---
+
+## 📊 Model Evaluation Results
+
+The following results were measured on the held-out test set using a 0.50 classification threshold.
+
+| Model | Accuracy | Precision | Recall | F1-Score | ROC-AUC |
+|---|---:|---:|---:|---:|---:|
+| Gradient Boosting | 80.48% | 66.89% | 52.41% | 58.77% | 84.41% |
+| Logistic Regression | 80.55% | 65.72% | 55.88% | 60.40% | 84.21% |
+| Random Forest | 80.13% | 66.10% | 51.60% | 57.96% | 83.86% |
+| Decision Tree | 79.84% | 63.47% | 56.68% | 59.89% | 82.97% |
+
+### Threshold Optimization
+
+The deployed Gradient Boosting model uses a classification threshold of **0.35**, selected to improve the precision-recall trade-off.
+
+| Metric | At 0.35 threshold |
+|---|---:|
+| Accuracy | 77.64% |
+| Precision | 56.26% |
+| Recall | 70.86% |
+| F1-Score | 62.72% |
+| ROC-AUC | 84.41% |
+
+This threshold increases churn detection recall compared with the default 0.50 threshold, helping identify more potentially at-risk customers.
+
 ## Key Features
 
 - **Customer Churn Prediction:** Predicts the probability of a customer leaving using a trained Gradient Boosting classifier.
